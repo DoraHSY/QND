@@ -1,0 +1,6 @@
+// 菜谱相关组件导出
+export { default as RecipeCard } from './RecipeCard'
+export { default as IngredientList } from './IngredientList'
+export { default as CookingSteps } from './CookingSteps'
+export { default as RecipeDetail } from './RecipeDetail'
+export { default as FavoriteList } from './FavoriteList'
